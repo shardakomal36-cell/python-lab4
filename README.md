@@ -159,3 +159,86 @@ Total Eligible Students: 5
 
 ## Conclusion
 The program successfully uses Pandas DataFrames to filter and sort student records based on marks and attendance requirements.
+## FPL21: Missing-Value Cleaning and Group Summary
+
+### Objective
+To use Pandas for handling missing values, calculating category-wise means, and saving cleaned records into a CSV file.
+
+### Program Features
+- Reads category-value records from user input.
+- Converts values into numeric data.
+- Identifies missing values represented by `NA`.
+- Fills missing values using the mean of their respective categories.
+- Displays the number of missing values filled.
+- Calculates category-wise averages in alphabetical order.
+- Displays averages with exactly two decimal places.
+- Saves cleaned records in `cleaned_data.csv`.
+
+### Sample Test Case 1: Missing Values
+
+**Input**
+```text
+6
+Food 10
+Food NA
+Food 20
+Travel 30
+Travel NA
+Travel 60
+```
+
+**Output**
+```text
+Missing values filled: 2
+Category Averages:
+Food: 15.00
+Travel: 45.00
+```
+
+### Sample Test Case 2: No Missing Values
+
+**Input**
+```text
+4
+Books 20
+Books 40
+Games 60
+Games 80
+```
+
+**Output**
+```text
+Missing values filled: 0
+Category Averages:
+Books: 30.00
+Games: 70.00
+```
+
+### Sample Test Case 3: Multiple Categories
+
+**Input**
+```text
+7
+A 10
+B 20
+A NA
+C 30
+B NA
+C 60
+A 30
+```
+
+**Output**
+```text
+Missing values filled: 2
+Category Averages:
+A: 20.00
+B: 20.00
+C: 45.00
+```
+
+### Generated File
+- `cleaned_data.csv` — contains the cleaned category-value records.
+
+### Conclusion
+Successfully implemented missing-value handling and category-wise summary calculations using Pandas.
