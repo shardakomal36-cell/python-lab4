@@ -242,3 +242,78 @@ C: 45.00
 
 ### Conclusion
 Successfully implemented missing-value handling and category-wise summary calculations using Pandas.
+## FPL22: Sales Visualization with Matplotlib and Seaborn
+
+### Objective
+To create sales visualizations using Matplotlib and Seaborn with Pandas DataFrame.
+
+### Program Features
+- Reads labelled sales values from user input.
+- Creates a Pandas DataFrame.
+- Generates a Matplotlib line chart saved as `sales_line.png`.
+- Generates a Seaborn bar chart saved as `sales_bar.png`.
+- Preserves input order in both charts.
+- Calculates total sales.
+- Identifies the label with the highest sales.
+- Selects the first record when highest sales values are tied.
+- Displays sales totals with exactly two decimal places.
+
+### Sample Test Case 1
+
+**Input**
+```text
+4
+January 1000
+February 1500
+March 1200
+April 1800
+```
+
+**Output**
+```text
+Total Sales: 5500.00
+Highest Sales: April
+```
+
+### Sample Test Case 2: Tied Highest Sales
+
+**Input**
+```text
+5
+North 2000
+South 3000
+East 3000
+West 1500
+Central 2500
+```
+
+**Output**
+```text
+Total Sales: 12000.00
+Highest Sales: South
+```
+
+### Sample Test Case 3: Decimal Values
+
+**Input**
+```text
+3
+ProductA 500.50
+ProductB 750.25
+ProductC 250.75
+```
+
+**Output**
+```text
+Total Sales: 1501.50
+Highest Sales: ProductB
+```
+
+### Generated Charts
+- `sales_line.png` — Matplotlib line chart.
+- `sales_bar.png` — Seaborn bar chart.
+
+**Charts generated using: Sample Test Case 1.**
+
+### Conclusion
+Successfully created sales visualizations and calculated sales summaries using Pandas, Matplotlib, and Seaborn.
