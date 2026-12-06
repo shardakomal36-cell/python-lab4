@@ -396,3 +396,87 @@ Failed Students: None
 
 ### Conclusion
 Successfully implemented student performance analysis using Pandas, including average calculations, pass/fail evaluation, topper identification, and CSV report generation.
+## FPL24: Sales Data Analysis and Category Report
+
+### Objective
+To analyse sales records using Pandas and create a category-wise revenue report and Seaborn bar chart.
+
+### Program Features
+- Calculates revenue for each record using quantity × unit price.
+- Calculates total revenue.
+- Groups repeated product names and calculates total product revenue.
+- Identifies the highest-revenue product.
+- Selects the alphabetically first product when revenues tie.
+- Displays category-wise revenue in alphabetical order.
+- Saves the category summary in `category_report.csv`.
+- Creates a Seaborn bar chart saved as `category_sales.png`.
+- Displays revenue values with exactly two decimal places.
+
+### Sample Test Case 1: Repeated Products
+
+**Input**
+```text
+5
+Laptop Electronics 2 500
+Mouse Accessories 5 20
+Laptop Electronics 1 500
+Keyboard Accessories 3 50
+Monitor Electronics 1 200
+```
+
+**Output**
+```text
+Total Revenue: 1950.00
+Highest Revenue Product: Laptop
+Category-wise Revenue:
+Accessories: 250.00
+Electronics: 1700.00
+```
+
+### Sample Test Case 2: Tied Product Revenue
+
+**Input**
+```text
+4
+Apple Phones 2 500
+Samsung Phones 1 1000
+Sony Audio 2 300
+Boat Audio 3 200
+```
+
+**Output**
+```text
+Total Revenue: 3200.00
+Highest Revenue Product: Apple
+Category-wise Revenue:
+Audio: 1200.00
+Phones: 2000.00
+```
+
+### Sample Test Case 3: Decimal Prices
+
+**Input**
+```text
+5
+Pen Stationery 10 1.50
+Notebook Stationery 5 4.00
+Bottle Lifestyle 2 7.25
+Bag Lifestyle 1 20.00
+Eraser Stationery 5 0.50
+```
+
+**Output**
+```text
+Total Revenue: 72.00
+Highest Revenue Product: Bag
+Category-wise Revenue:
+Lifestyle: 34.50
+Stationery: 37.50
+```
+
+### Generated Files
+- `category_report.csv` — category-wise revenue summary.
+- `category_sales.png` — Seaborn bar chart of category revenue.
+
+### Conclusion
+Successfully implemented sales analysis using Pandas and Seaborn, including product-wise revenue calculation, category grouping, alphabetical tie-breaking, CSV reporting, and visualization.
