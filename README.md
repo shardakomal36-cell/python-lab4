@@ -317,3 +317,82 @@ Highest Sales: ProductB
 
 ### Conclusion
 Successfully created sales visualizations and calculated sales summaries using Pandas, Matplotlib, and Seaborn.
+## FPL23: Student Performance Analytics
+
+### Objective
+To analyse student marks and attendance using Pandas and generate a CSV performance report.
+
+### Program Features
+- Reads student names, three subject marks, and attendance.
+- Calculates individual student averages.
+- Calculates the class average.
+- Identifies the student with the highest average.
+- Selects the first student when topper averages are tied.
+- Checks pass criteria: every subject mark must be at least 40 and attendance must be at least 75%.
+- Displays the number of students who pass.
+- Displays failed student names in input order, or None if everyone passes.
+- Saves all records, averages, and results in `student_report.csv`.
+- Uses unrounded averages for comparisons and displays averages to two decimal places.
+
+### Sample Test Case 1: Normal Performance
+
+**Input**
+```text
+4
+Aman 80 85 90 90
+Riya 70 75 80 85
+Karan 35 80 75 90
+Neha 90 95 85 95
+```
+
+**Output**
+```text
+Class Average: 78.33
+Topper: Neha
+Students Passed: 3
+Failed Students: Karan
+```
+
+### Sample Test Case 2: Topper Tie and Attendance Failure
+
+**Input**
+```text
+5
+Asha 90 90 90 90
+Bharat 95 85 90 80
+Charu 80 80 80 70
+Deep 60 70 80 75
+Esha 30 90 90 95
+```
+
+**Output**
+```text
+Class Average: 80.00
+Topper: Asha
+Students Passed: 3
+Failed Students: Charu, Esha
+```
+
+### Sample Test Case 3: All Students Pass
+
+**Input**
+```text
+3
+Mira 80 80 80 90
+Dev 70 75 80 75
+Zoya 90 85 95 100
+```
+
+**Output**
+```text
+Class Average: 81.67
+Topper: Zoya
+Students Passed: 3
+Failed Students: None
+```
+
+### Generated File
+- `student_report.csv` — contains student records, subject marks, attendance, calculated averages, and Pass/Fail results.
+
+### Conclusion
+Successfully implemented student performance analysis using Pandas, including average calculations, pass/fail evaluation, topper identification, and CSV report generation.
