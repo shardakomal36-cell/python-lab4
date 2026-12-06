@@ -70,3 +70,92 @@ Array after adding 5: [ 7  9 11 13 15 17 19 21]
 
 ## Conclusion
 The NumPy Array Analyzer successfully performs statistical operations, array slicing, and vectorized addition using NumPy.
+---
+
+# FPL20 – Pandas Filtering and Sorting
+
+## Objective
+To read student records into a Pandas DataFrame, filter eligible students, and sort them according to marks and names.
+
+## Eligibility Criteria
+- Marks must be at least 60.
+- Attendance must be at least 75%.
+
+Both conditions must be satisfied.
+
+## Program Features
+1. Reads student names, marks, and attendance.
+2. Stores records in a Pandas DataFrame.
+3. Filters eligible students.
+4. Sorts marks in descending order.
+5. Sorts names alphabetically when marks are equal.
+6. Displays the total number of eligible students.
+7. Displays `No Eligible Students` when nobody qualifies.
+
+## Source Code
+File: `FPL20.py`
+
+## Sample Test Cases
+
+### Test Case 1 – Eligible Students
+
+**Input:**
+```text
+5
+Aman 85 90
+Riya 55 80
+Karan 72 78
+Neha 90 95
+Priya 65 70
+```
+
+**Output:**
+```text
+ Name  Marks  Attendance
+ Neha     90          95
+ Aman     85          90
+Karan     72          78
+Total Eligible Students: 3
+```
+
+### Test Case 2 – No Eligible Students
+
+**Input:**
+```text
+4
+Aman 45 90
+Riya 55 80
+Karan 59 95
+Neha 50 60
+```
+
+**Output:**
+```text
+No Eligible Students
+```
+
+### Test Case 3 – Tied Marks
+
+**Input:**
+```text
+5
+Riya 80 90
+Aman 80 85
+Karan 70 80
+Neha 80 95
+Priya 60 75
+```
+
+**Output:**
+```text
+ Name  Marks  Attendance
+ Aman     80          85
+ Neha     80          95
+ Riya     80          90
+Karan     70          80
+Priya     60          75
+Total Eligible Students: 5
+```
+
+## Conclusion
+The program successfully uses Pandas DataFrames to filter and sort student records based on marks and attendance requirements.
